@@ -2,28 +2,26 @@ const express = require('express');
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Middleware
 app.use(express.json());
-app.use(express.static('public')); // para sa static files (HTML, CSS)
+app.use(express.static('public'));
 
-// In-memory storage (mawawala kapag nag-restart ang server)
 let storedData = {};
 
-// Homepage – kung may place at job sa query, mag-redirect agad sa Roblox
+// Homepage - redirect sa roblox:// kung may place at job
 app.get('/', (req, res) => {
     const placeId = req.query.place;
     const jobId = req.query.job;
 
     if (placeId && jobId) {
-        const robloxUrl = `https://www.roblox.com/games/${placeId}?gameInstanceId=${jobId}`;
-        return res.redirect(robloxUrl);
+        // ✅ GAMITIN ANG roblox:// URI PARA MAG-OPEN ANG APP
+        const robloxAppUrl = `roblox://placeId=${placeId}&gameInstanceId=${jobId}`;
+        return res.redirect(robloxAppUrl);
     }
 
-    // Kung walang parameters, ipakita ang HTML form
     res.sendFile(__dirname + '/public/index.html');
 });
 
-// API: I-save ang Job ID mula sa Roblox script
+// API: I-save ang Job ID
 app.post('/api/save', (req, res) => {
     const { placeId, jobId, username, timestamp } = req.body;
 
@@ -31,7 +29,6 @@ app.post('/api/save', (req, res) => {
         return res.status(400).json({ error: 'Missing placeId or jobId' });
     }
 
-    // I-save sa memory
     storedData[jobId] = {
         placeId: placeId,
         username: username || 'Unknown',
@@ -47,12 +44,10 @@ app.post('/api/save', (req, res) => {
     });
 });
 
-// API: Kunin ang lahat ng history
 app.get('/api/history', (req, res) => {
     res.json(storedData);
 });
 
-// API: Kunin ang pinakabagong entry
 app.get('/api/latest', (req, res) => {
     const keys = Object.keys(storedData);
     if (keys.length === 0) {

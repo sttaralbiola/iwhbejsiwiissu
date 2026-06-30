@@ -1,0 +1,12 @@
+{
+  "name": "roblox-auto-join",
+  "version": "1.0.0",
+  "description": "Auto join Roblox server via job id",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

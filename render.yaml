@@ -1,0 +1,26 @@
+services:
+  - type: web
+    name: sttar-free-claude-code
+    runtime: docker
+    plan: free
+    region: singapore
+    branch: fcc-render
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeployTrigger: commit
+    healthCheckPath: /health
+    envVars:
+      - key: HOST
+        value: "0.0.0.0"
+      - key: PORT
+        value: "10000"
+      - key: FCC_OPEN_BROWSER
+        value: "false"
+      - key: PROXY_AUTH_ENABLED
+        value: "true"
+      - key: ANTHROPIC_AUTH_TOKEN
+        generateValue: true
+      - key: MODEL
+        value: "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free"
+      - key: FCC_CUSTOM_PROVIDERS
+        value: '[{"provider_id":"custom_6b24afde62c881919525bd132f874a3c","display_name":"Kilo Free","base_url":"https://ai-gateway.kilo.ai/api/v1","api_keys":[],"api_format":"openai_chat","model_ids":["kilo-auto/free","reflection/beam-contributor","upstage/solar-mini-4-5-free","prime-intellect/intellect-4:free"]}]'

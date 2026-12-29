@@ -1,0 +1,11 @@
+.git
+.github
+.venv
+__pycache__
+*.py[cod]
+.env
+.env.*
+!.env.example
+.fcc
+node_modules
+.DS_Store

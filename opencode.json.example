@@ -1,0 +1,156 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "free-claude-code": {
+      "name": "Free Claude Code (Kilo Free)",
+      "env": [
+        "FCC_PROXY_TOKEN"
+      ],
+      "package": "@opencode/ai/providers/openai/responses",
+      "settings": {
+        "baseURL": "https://YOUR-RENDER-SERVICE.onrender.com/v1",
+        "headerTimeout": false,
+        "chunkTimeout": false,
+        "timeout": false
+      },
+      "models": {
+        "kilo-auto/free": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free",
+          "name": "Kilo Auto Free",
+          "capabilities": {
+            "tools": false,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 256000,
+            "output": 32768
+          }
+        },
+        "reflection/beam-contributor": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/reflection/beam-contributor",
+          "name": "Reflection Beam Contributor (Free)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "upstage/solar-mini-4-5-free": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/upstage/solar-mini-4-5-free",
+          "name": "Upstage Solar Mini 4.5 (Free)",
+          "capabilities": {
+            "tools": false,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 524288,
+            "output": 131072
+          }
+        },
+        "prime-intellect/intellect-4:free": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/prime-intellect/intellect-4:free",
+          "name": "Prime Intellect 4 (Free)",
+          "capabilities": {
+            "tools": false,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "claude-fable-5-2": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free",
+          "name": "Claude Fable 5.2 (Kilo Free alias, not Anthropic)",
+          "capabilities": {
+            "tools": false,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 256000,
+            "output": 32768
+          }
+        },
+        "claude-opus-5-5": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/reflection/beam-contributor",
+          "name": "Claude Opus 5.5 (Kilo Free alias, not Anthropic)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "claude-sonnet-5-5": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/prime-intellect/intellect-4:free",
+          "name": "Claude Sonnet 5.5 (Kilo Free alias, not Anthropic)",
+          "capabilities": {
+            "tools": false,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "claude-haiku-5-5": {
+          "modelID": "custom_6b24afde62c881919525bd132f874a3c/upstage/solar-mini-4-5-free",
+          "name": "Claude Haiku 5.5 (Kilo Free alias, not Anthropic)",
+          "capabilities": {
+            "tools": false,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 524288,
+            "output": 131072
+          }
+        }
+      }
+    }
+  }
+}

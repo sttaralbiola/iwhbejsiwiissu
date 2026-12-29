@@ -8,7 +8,7 @@
       ],
       "package": "@opencode/ai/providers/openai/responses",
       "settings": {
-        "baseURL": "https://YOUR-RENDER-SERVICE.onrender.com/v1",
+        "baseURL": "https://sttar-free-claude-code-l8ew.onrender.com/",
         "headerTimeout": false,
         "chunkTimeout": false,
         "timeout": false

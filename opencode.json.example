@@ -14,11 +14,75 @@
         "timeout": false
       },
       "models": {
+        "claude-fable-5-2": {
+          "name": "Fable 5.2 alias → Kilo Auto Free (not Anthropic Claude)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 256000,
+            "output": 32768
+          }
+        },
+        "claude-opus-5-6": {
+          "name": "Opus 5.6 alias → INTELLECT-4 Free (not Anthropic Claude)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "claude-sonnet-5-6": {
+          "name": "Sonnet 5.6 alias → Reflection Beam Free (not Anthropic Claude)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 1048576,
+            "output": 131072
+          }
+        },
+        "claude-haiku-5-5": {
+          "name": "Haiku 5.5 alias → Solar Mini 4.5 Free (not Anthropic Claude)",
+          "capabilities": {
+            "tools": true,
+            "input": [
+              "text"
+            ],
+            "output": [
+              "text"
+            ]
+          },
+          "limit": {
+            "context": 524288,
+            "output": 131072
+          }
+        },
         "kilo-auto/free": {
           "modelID": "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free",
           "name": "Kilo Auto Free",
           "capabilities": {
-            "tools": false,
+            "tools": true,
             "input": [
               "text"
             ],
@@ -52,7 +116,7 @@
           "modelID": "custom_6b24afde62c881919525bd132f874a3c/upstage/solar-mini-4-5-free",
           "name": "Upstage Solar Mini 4.5 (Free)",
           "capabilities": {
-            "tools": false,
+            "tools": true,
             "input": [
               "text"
             ],
@@ -67,41 +131,7 @@
         },
         "prime-intellect/intellect-4:free": {
           "modelID": "custom_6b24afde62c881919525bd132f874a3c/prime-intellect/intellect-4:free",
-          "name": "Prime Intellect 4 (Free)",
-          "capabilities": {
-            "tools": false,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 1048576,
-            "output": 131072
-          }
-        },
-        "claude-fable-5-2": {
-          "modelID": "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free",
-          "name": "Claude Fable 5.2 (Kilo Free alias, not Anthropic)",
-          "capabilities": {
-            "tools": false,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 256000,
-            "output": 32768
-          }
-        },
-        "claude-opus-5-5": {
-          "modelID": "custom_6b24afde62c881919525bd132f874a3c/reflection/beam-contributor",
-          "name": "Claude Opus 5.5 (Kilo Free alias, not Anthropic)",
+          "name": "Prime Intellect INTELLECT-4 (Free)",
           "capabilities": {
             "tools": true,
             "input": [
@@ -113,40 +143,6 @@
           },
           "limit": {
             "context": 1048576,
-            "output": 131072
-          }
-        },
-        "claude-sonnet-5-5": {
-          "modelID": "custom_6b24afde62c881919525bd132f874a3c/prime-intellect/intellect-4:free",
-          "name": "Claude Sonnet 5.5 (Kilo Free alias, not Anthropic)",
-          "capabilities": {
-            "tools": false,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 1048576,
-            "output": 131072
-          }
-        },
-        "claude-haiku-5-5": {
-          "modelID": "custom_6b24afde62c881919525bd132f874a3c/upstage/solar-mini-4-5-free",
-          "name": "Claude Haiku 5.5 (Kilo Free alias, not Anthropic)",
-          "capabilities": {
-            "tools": false,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
-          },
-          "limit": {
-            "context": 524288,
             "output": 131072
           }
         }

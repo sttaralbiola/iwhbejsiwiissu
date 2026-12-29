@@ -22,5 +22,13 @@ services:
         generateValue: true
       - key: MODEL
         value: "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free"
+      - key: MODEL_FABLE
+        value: "custom_6b24afde62c881919525bd132f874a3c/kilo-auto/free"
+      - key: MODEL_OPUS
+        value: "custom_6b24afde62c881919525bd132f874a3c/prime-intellect/intellect-4:free"
+      - key: MODEL_SONNET
+        value: "custom_6b24afde62c881919525bd132f874a3c/reflection/beam-contributor"
+      - key: MODEL_HAIKU
+        value: "custom_6b24afde62c881919525bd132f874a3c/upstage/solar-mini-4-5-free"
       - key: FCC_CUSTOM_PROVIDERS
         value: '[{"provider_id":"custom_6b24afde62c881919525bd132f874a3c","display_name":"Kilo Free","base_url":"https://ai-gateway.kilo.ai/api/v1","api_keys":[],"api_format":"openai_chat","model_ids":["kilo-auto/free","reflection/beam-contributor","upstage/solar-mini-4-5-free","prime-intellect/intellect-4:free"]}]'

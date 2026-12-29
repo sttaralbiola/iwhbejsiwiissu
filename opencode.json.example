@@ -4,7 +4,7 @@
     "free-claude-code": {
       "name": "Free Claude Code (Kilo Free)",
       "env": [
-        "FCC_PROXY_TOKEN"
+        "oXq8YsDGNJJfUW2F2aTOS5iXLhajcouVkKwa2MBXXA0="
       ],
       "package": "@opencode/ai/providers/openai/responses",
       "settings": {

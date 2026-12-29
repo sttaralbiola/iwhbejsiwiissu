@@ -4,11 +4,11 @@
     "free-claude-code": {
       "name": "Free Claude Code (Kilo Free)",
       "env": [
-        "oXq8YsDGNJJfUW2F2aTOS5iXLhajcouVkKwa2MBXXA0="
+        "FCC_PROXY_TOKEN"
       ],
       "package": "@opencode/ai/providers/openai/responses",
       "settings": {
-        "baseURL": "https://sttar-free-claude-code-l8ew.onrender.com/",
+        "baseURL": "https://sttar-free-claude-code-l8ew.onrender.com/v1",
         "headerTimeout": false,
         "chunkTimeout": false,
         "timeout": false
@@ -18,12 +18,8 @@
           "name": "Fable 5.2 alias → Kilo Auto Free (not Anthropic Claude)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 256000,
@@ -34,12 +30,8 @@
           "name": "Opus 5.6 alias → INTELLECT-4 Free (not Anthropic Claude)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 1048576,
@@ -50,12 +42,8 @@
           "name": "Sonnet 5.6 alias → Reflection Beam Free (not Anthropic Claude)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 1048576,
@@ -66,12 +54,8 @@
           "name": "Haiku 5.5 alias → Solar Mini 4.5 Free (not Anthropic Claude)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 524288,
@@ -83,12 +67,8 @@
           "name": "Kilo Auto Free",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 256000,
@@ -100,12 +80,8 @@
           "name": "Reflection Beam Contributor (Free)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 1048576,
@@ -117,12 +93,8 @@
           "name": "Upstage Solar Mini 4.5 (Free)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 524288,
@@ -134,12 +106,8 @@
           "name": "Prime Intellect INTELLECT-4 (Free)",
           "capabilities": {
             "tools": true,
-            "input": [
-              "text"
-            ],
-            "output": [
-              "text"
-            ]
+            "input": ["text"],
+            "output": ["text"]
           },
           "limit": {
             "context": 1048576,
